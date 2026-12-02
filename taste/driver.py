@@ -21,7 +21,7 @@ MAX_TOKENS = 1024         # punchy outputs, no conversational bloat
 
 # Flash-tier driver candidates — cloud APIs only, cheapest sufficient
 DRIVER_CANDIDATES = [
-    "gemini-2.5-flash",
+    "gemini-3.5-flash-lite",
     "grok-4-fast",
     "qwen-flash",          # DashScope API — cloud, not local
     "deepseek-chat",
