@@ -1,3 +1,4 @@
+# Seat: pax
 """interview — E1 permutation: adaptive 3-question interview (held with
 control).
 

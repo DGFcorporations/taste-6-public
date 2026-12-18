@@ -1,3 +1,4 @@
+# Seat: pax
 """hone — F1 permutation: best-of-3, taste-scored (held with control).
 
 Generate 3 candidates → score → pick → iterate flag if under threshold.

@@ -1,3 +1,4 @@
+# Seat: pax
 """score — D1 permutation: rules scorer (held with control).
 
 Two components, both free and deterministic:

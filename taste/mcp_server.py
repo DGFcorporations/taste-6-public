@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-6 MCP server — the fleet interface (contract §5).
 
 Exposes the four contract tools over stdio so any MCP-speaking seat can

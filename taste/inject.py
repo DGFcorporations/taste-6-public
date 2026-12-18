@@ -1,3 +1,4 @@
+# Seat: pax
 """inject — I4 permutation: dual-mode packet compiler.
 
 task mode: control-shaped full bundle (contract §2 shape) — the wire packet.

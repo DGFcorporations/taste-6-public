@@ -1,3 +1,4 @@
+# Seat: pax
 """curate — H6 permutation: the self-editing brain (propose-only).
 
 The agent drafts and proposes working-set mutations; ONLY the owner's

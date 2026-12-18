@@ -1,3 +1,4 @@
+# Seat: pax
 """segments — J2 permutation: dynamic, agent-shaped decomposition.
 
 The agent's own process taste proposes the segments per task_ctx: a

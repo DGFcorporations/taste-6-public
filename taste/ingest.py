@@ -1,3 +1,4 @@
+# Seat: pax
 """ingest — cold-start pipeline: docs → candidate layers + restatements.
 
 Deterministic extraction (the control's bias — LLM-assisted extraction

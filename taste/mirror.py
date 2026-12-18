@@ -1,3 +1,4 @@
+# Seat: pax
 """mirror — intent echo before execution (held with control).
 
 Attended: gate=required — nothing runs until the owner confirms.

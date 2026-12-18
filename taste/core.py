@@ -1,3 +1,4 @@
+# Seat: pax
 """core — the standards engine (taste-6: B7 confidence-gated retrieval,
 evidence-driven confidence, working-set purge hooks, ONE feedback handler).
 

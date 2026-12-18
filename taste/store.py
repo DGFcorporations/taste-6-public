@@ -1,3 +1,4 @@
+# Seat: pax
 """Storage — G1 permutation: SQLite WAL, embeddings as packed f32 BLOBs.
 
 taste-6 adds the working_set table (H6) — the agent's bounded curated

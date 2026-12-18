@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-6 wire shapes — mirrors contract v1 (taste-bench/contract/models.py).
 
 Self-contained by design: variants are independent implementations, the

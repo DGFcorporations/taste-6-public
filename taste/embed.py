@@ -1,3 +1,4 @@
+# Seat: pax
 """Embedding — C3 permutation: BGE-small-en-v1.5 via fastembed (ONNX, local).
 
 Falls back to a deterministic hashing embedder when the model can't load

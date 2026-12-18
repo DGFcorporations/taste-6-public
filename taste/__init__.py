@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-6 — self-editing agent variant of the TASTE cohort.
 
 Permutation: A5 procedural patterns · B7 confidence-gated retrieval ·
